@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Embedded Calendar Preview</title>
+  <title>Embedded Outlook Calendar Preview</title>
 
   <style>
     body {
@@ -20,7 +20,7 @@
     .iframe-container {
       width: 100%;
       max-width: 1000px;
-      aspect-ratio: 16 / 9;
+      height: 650px;
       border: 1px solid #ccc;
       background: #fff;
     }
@@ -34,10 +34,13 @@
 </head>
 <body>
 
-  <h1>Embedded Calendar Test</h1>
+  <h1>Embedded Outlook Calendar Test</h1>
 
   <div class="iframe-container">
-    <iframe>https://outlook.office365.com/owa/calendar/49b15f2ddbb5452dac6ec46776291a9a@ucf.edu/14473bac0ee54df589c4d74477bcfebe2694459478892534455/calendar.html</iframe>
+    <iframe
+      src="https://outlook.office365.com/owa/calendar/49b15f2ddbb5452dac6ec46776291a9a@ucf.edu/14473bac0ee54df589c4d74477bcfebe2694459478892534455/calendar.html"
+      loading="lazy"
+    ></iframe>
   </div>
 
 </body>
